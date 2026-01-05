@@ -40,6 +40,6 @@ The Red Ghost uses **Breadth-First Search (BFS)** to calculate the shortest path
    
 
 ## 🔮 Future Improvements
-- **A* (A-Star) Pathfinding:** Upgrade the BFS algorithm to A* to account for movement costs (e.g., mud tiles).
+- **A*** **(A-Star) Pathfinding:** Upgrade the BFS algorithm to A* to account for movement costs (e.g., mud tiles).
 - **Multi-Threading:** Move the AI pathfinding calculations to a separate thread to prevent frame drops on larger maps.
 - **Config File:** Load map layouts from an external `.json` file instead of hardcoding the matrix.
