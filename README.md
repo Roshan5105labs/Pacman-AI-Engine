@@ -29,13 +29,15 @@ The Red Ghost uses **Breadth-First Search (BFS)** to calculate the shortest path
    git clone https://github.com/Roshan5105labs/Pacman-AI-Engine.git
    ```
 2. Install Dependencies:
- ```bash
+    ```bash
    pip install pygame
-```
+   ```
 3. Run the engine:
- ```bash
-  python main.py
-```
+   ```bash
+   python main.py
+   ```
+ 
+   
 
 ## 🔮 Future Improvements
 - **A* (A-Star) Pathfinding:** Upgrade the BFS algorithm to A* to account for movement costs (e.g., mud tiles).
