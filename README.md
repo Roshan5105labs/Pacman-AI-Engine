@@ -26,7 +26,7 @@ The Red Ghost uses **Breadth-First Search (BFS)** to calculate the shortest path
 ## 🎮 How to Run
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/Roshan5105labs/Pacman-AI-Engine.git](https://github.com/Roshan5105labs/Pacman-AI-Engine.git)
+   git clone https://github.com/Roshan5105labs/Pacman-AI-Engine.git
    ```
 2. Install Dependencies:
  ```bash
